@@ -167,13 +167,6 @@ npm run typecheck # TypeScript チェック
 npm run check  # lint + typecheck + build を実行
 ```
 
-### Docker を使用する場合
-
-```bash
-docker compose up app --build # アプリをビルドして起動
-docker compose up dev --build # ポート 3001 で開発モードを起動
-```
-
 ## 他のプラットフォーム向けの更新
 
 すべてのプラットフォーム対応は、次の2つの正本ファイルを基盤としています。ソースを編集してから、同期スクリプトを実行してください。

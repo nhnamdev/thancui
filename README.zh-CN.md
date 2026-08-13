@@ -167,13 +167,6 @@ npm run typecheck # TypeScript 检查
 npm run check    # 同时运行 lint + typecheck + build
 ```
 
-### 使用 Docker
-
-```bash
-docker compose up app --build # 构建并运行应用
-docker compose up dev --build # 在开发模式下运行，端口 3001
-```
-
 ## 为其他平台更新指令
 
 有两个单一事实来源文件驱动所有平台支持。编辑源文件后运行同步脚本即可：

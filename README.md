@@ -174,13 +174,6 @@ npm run typecheck # TypeScript check
 npm run check  # Run lint + typecheck + build
 ```
 
-### If using docker
-
-```bash
-docker compose up app --build # build and run the app
-docker compose up dev --build # run the app in dev mode on port 3001
-```
-
 ## Updating for Other Platforms
 
 Two source-of-truth files power all platform support. Edit the source, then run the sync script:
