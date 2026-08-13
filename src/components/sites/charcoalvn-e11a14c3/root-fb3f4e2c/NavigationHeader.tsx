@@ -94,24 +94,23 @@ export default function NavigationHeader() {
           </div>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-[25px] font-sans font-medium text-[15px] text-[#222]">
-            <Link href="/" className="hover:text-[#dd3333] transition-colors py-2">
+          <nav className="hidden lg:flex items-center gap-[28px] font-sans font-semibold text-[15px] text-[#222]">
+            <Link href="/" className="hover:text-[#dd3333] transition-colors py-2 hover-underline-expand">
               Home
             </Link>
 
             {/* Products Dropdown */}
-            <div
-              className="relative group py-2"
-            >
-              <Link href={productsMenu.href} className="hover:text-[#dd3333] flex items-center gap-1 transition-colors">
-                {productsMenu.title} <i className="fa-solid fa-chevron-down text-[10px]"></i>
+            <div className="relative group py-2">
+              <Link href={productsMenu.href} className="hover:text-[#dd3333] flex items-center gap-1.5 transition-colors hover-underline-expand">
+                <span>{productsMenu.title}</span>
+                <i className="fa-solid fa-chevron-down text-[10px] transition-transform duration-300 group-hover:rotate-180"></i>
               </Link>
-              <div className="absolute top-full left-0 hidden group-hover:block bg-white shadow-lg border border-[#eee] py-2 w-[240px] z-50 rounded-sm">
+              <div className="absolute top-full left-0 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 pointer-events-none group-hover:pointer-events-auto transition-all duration-300 bg-white shadow-2xl border-t-2 border-t-[#dd3333] border border-[#eee] py-3 w-[250px] z-50 rounded-b-md">
                 {productsMenu.items.map((item, idx) => (
                   <Link
                     key={idx}
                     href={item.href}
-                    className="block px-4 py-2 hover:bg-[#f7f7f7] hover:text-[#dd3333] transition-colors text-[14px]"
+                    className="block px-5 py-2.5 hover:bg-red-50/50 hover:text-[#dd3333] transition-all duration-200 text-[14px] hover:translate-x-1.5"
                   >
                     {item.title}
                   </Link>
@@ -120,18 +119,17 @@ export default function NavigationHeader() {
             </div>
 
             {/* Network Dropdown */}
-            <div
-              className="relative group py-2"
-            >
-              <Link href={networkMenu.href} className="hover:text-[#dd3333] flex items-center gap-1 transition-colors">
-                Network <i className="fa-solid fa-chevron-down text-[10px]"></i>
+            <div className="relative group py-2">
+              <Link href={networkMenu.href} className="hover:text-[#dd3333] flex items-center gap-1.5 transition-colors hover-underline-expand">
+                <span>Network</span>
+                <i className="fa-solid fa-chevron-down text-[10px] transition-transform duration-300 group-hover:rotate-180"></i>
               </Link>
-              <div className="absolute top-full left-0 hidden group-hover:block bg-white shadow-lg border border-[#eee] py-2 w-[340px] z-50 rounded-sm">
+              <div className="absolute top-full left-0 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 pointer-events-none group-hover:pointer-events-auto transition-all duration-300 bg-white shadow-2xl border-t-2 border-t-[#dd3333] border border-[#eee] py-3 w-[350px] z-50 rounded-b-md">
                 {networkMenu.items.map((item, idx) => (
                   <Link
                     key={idx}
                     href={item.href}
-                    className="block px-4 py-2 hover:bg-[#f7f7f7] hover:text-[#dd3333] transition-colors text-[14px]"
+                    className="block px-5 py-2.5 hover:bg-red-50/50 hover:text-[#dd3333] transition-all duration-200 text-[14px] hover:translate-x-1.5"
                   >
                     {item.title}
                   </Link>
@@ -139,29 +137,29 @@ export default function NavigationHeader() {
               </div>
             </div>
 
-            <Link href="/about-us/" className="hover:text-[#dd3333] transition-colors py-2">
+            <Link href="/about-us/" className="hover:text-[#dd3333] transition-colors py-2 hover-underline-expand">
               About us
             </Link>
 
             {/* Blog Dropdown */}
-            <div
-              className="relative group py-2"
-            >
-              <Link href={blogMenu.href} className="hover:text-[#dd3333] flex items-center gap-1 transition-colors">
-                {blogMenu.title} <i className="fa-solid fa-chevron-down text-[10px]"></i>
+            <div className="relative group py-2">
+              <Link href={blogMenu.href} className="hover:text-[#dd3333] flex items-center gap-1.5 transition-colors hover-underline-expand">
+                <span>{blogMenu.title}</span>
+                <i className="fa-solid fa-chevron-down text-[10px] transition-transform duration-300 group-hover:rotate-180"></i>
               </Link>
-              <div className="absolute top-full left-0 hidden group-hover:block bg-white shadow-lg border border-[#eee] py-2 w-[220px] z-50 rounded-sm">
+              <div className="absolute top-full left-0 opacity-0 group-hover:opacity-100 translate-y-2 group-hover:translate-y-0 pointer-events-none group-hover:pointer-events-auto transition-all duration-300 bg-white shadow-2xl border-t-2 border-t-[#dd3333] border border-[#eee] py-3 w-[230px] z-50 rounded-b-md">
                 {blogMenu.items.map((item, idx) => (
                   <Link
                     key={idx}
                     href={item.href}
-                    className="block px-4 py-2 hover:bg-[#f7f7f7] hover:text-[#dd3333] transition-colors text-[14px]"
+                    className="block px-5 py-2.5 hover:bg-red-50/50 hover:text-[#dd3333] transition-all duration-200 text-[14px] hover:translate-x-1.5"
                   >
                     {item.title}
                   </Link>
                 ))}
               </div>
             </div>
+
 
             <Link href="/faq/" className="hover:text-[#dd3333] transition-colors py-2">
               FAQ

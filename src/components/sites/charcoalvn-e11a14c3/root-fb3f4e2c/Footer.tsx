@@ -99,11 +99,13 @@ export default function Footer() {
       {/* Floating Back to Top Button */}
       <button
         onClick={scrollToTop}
-        className="fixed bottom-[20px] right-[20px] bg-black/40 hover:bg-[#dd3333] text-white w-[45px] h-[45px] rounded-sm flex items-center justify-center transition-all duration-300 z-50 cursor-pointer shadow-md"
+        className="group fixed bottom-[20px] right-[20px] bg-black/60 backdrop-blur-md border border-white/20 hover:bg-[#dd3333] hover:border-[#dd3333] hover:shadow-[0_0_20px_rgba(221,51,51,0.6)] text-white w-[48px] h-[48px] rounded-full flex items-center justify-center transition-all duration-300 z-50 cursor-pointer shadow-lg hover:-translate-y-1 hover:scale-110"
         title="Back to Top"
+        aria-label="Back to top"
       >
-        <i className="fa-solid fa-chevron-up"></i>
+        <i className="fa-solid fa-chevron-up text-[16px] transition-transform duration-300 group-hover:-translate-y-0.5"></i>
       </button>
     </footer>
   );
 }
+

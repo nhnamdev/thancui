@@ -57,9 +57,9 @@ export default function FloatingContact() {
             href={btn.href}
             target={btn.href.startsWith('http') ? '_blank' : undefined}
             rel={btn.href.startsWith('http') ? 'noopener noreferrer' : undefined}
-            className={`flex items-center text-white relative shadow-lg rounded-full overflow-hidden transition-all duration-300 w-[60px] h-[60px] md:w-[170px] md:h-[50px] bg-gradient-to-b ${
+            className={`flex items-center text-white relative shadow-xl hover:shadow-2xl rounded-full overflow-hidden transition-all duration-300 w-[60px] h-[60px] md:w-[175px] md:h-[52px] bg-gradient-to-b ${
               btn.gradientClass
-            } hover:scale-105 hover:-translate-y-[1px] ${isShaking ? 'zipo-shake-animation' : ''}`}
+            } hover:scale-108 hover:-translate-y-1 hover:brightness-110 ${isShaking ? 'zipo-shake-animation' : ''}`}
             title={btn.title}
           >
             {/* Top Glossy Highlight bar */}
@@ -67,16 +67,16 @@ export default function FloatingContact() {
 
             {/* Circular icon wrap */}
             <div
-              className={`w-[60px] h-[60px] md:w-[50px] md:h-[50px] rounded-full flex items-center justify-center absolute left-0 top-0 bg-gradient-to-b ${
+              className={`w-[60px] h-[60px] md:w-[52px] md:h-[52px] rounded-full flex items-center justify-center absolute left-0 top-0 bg-gradient-to-b ${
                 btn.iconClass
-              } shadow-md`}
+              } shadow-md transition-transform duration-300 hover:scale-110`}
             >
-              <i className={`${btn.icon} text-[22px] md:text-[19px] text-white drop-shadow-md`}></i>
+              <i className={`${btn.icon} text-[22px] md:text-[20px] text-white drop-shadow-md`}></i>
             </div>
 
             {/* Text description (hides on mobile, matches desktop width details) */}
-            <div className="hidden md:flex flex-col justify-center pl-[58px] pr-[10px] w-full h-full text-left leading-tight">
-              <span className="text-[10px] font-bold text-white drop-shadow-sm uppercase">
+            <div className="hidden md:flex flex-col justify-center pl-[60px] pr-[10px] w-full h-full text-left leading-tight">
+              <span className="text-[10px] font-bold text-white drop-shadow-sm uppercase tracking-wide">
                 {btn.title}
               </span>
               {btn.value && (
@@ -86,6 +86,7 @@ export default function FloatingContact() {
               )}
             </div>
           </a>
+
         );
       })}
     </div>
